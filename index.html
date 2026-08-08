@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TRIQMA | Trio dengan Satu Fokus</title>
+    <!-- Google Fonts: Poppins & Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- WebGL Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Grain Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Floating Glass Island Navbar -->
+    <header class="floating-nav-wrapper">
+      <nav class="floating-nav">
+        <div class="nav-brand">
+          <img src="/logo-q.png" alt="TRIQMA Logo" class="nav-logo-img" />
+          <span class="brand-name">TRIQMA</span>
+        </div>
+
+        <div class="nav-status">
+          <span class="status-dot"></span>
+          <span class="status-text">3D EXPERIENCE</span>
+        </div>
+
+        <div class="nav-links">
+          <a href="#zone-1" class="nav-item"><span>01</span> SATRIA</a>
+          <a href="#zone-2" class="nav-item"><span>02</span> RYAN</a>
+          <a href="#zone-3" class="nav-item"><span>03</span> DUIKA</a>
+          <a href="#zone-project-1" class="nav-item"><span>04</span> WORKS</a>
+          <a href="#zone-core" class="nav-item nav-highlight"><span>05</span> CORE Q</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Scrollable Content Overlay -->
+    <main class="scroll-container">
+      
+      <!-- Hero / Intro Section -->
+      <section class="zone intro-zone" id="zone-hero">
+        <div class="double-bezel hero-card">
+          <div class="inner-core">
+            <div class="hud-tag">[ TRIQMA_SYSTEM // v1.0 ]</div>
+            <h1 class="hero-title">TRI<span class="highlight-q">Q</span>MA</h1>
+            <p class="hero-subtitle">Trio dengan Satu Fokus.</p>
+            <p class="hero-desc">Satu Visi, Tiga Otak, Hasil Maksimal. Kami merevolusi cara bisnis lokal dan ekosistem digital tumbuh melalui teknologi web masa depan.</p>
+            <div class="scroll-indicator">
+              <span>SCROLL TO EXPLORE SPATIAL CORE</span>
+              <div class="chevron"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Zone 1: Satria -->
+      <section class="zone team-zone" id="zone-1">
+        <div class="double-bezel member-card">
+          <div class="inner-core">
+            <div class="hud-header">
+              <span class="hud-node">[ NODE_01 // BACKEND_LEAD ]</span>
+              <span class="hud-id">SYS_ID #001</span>
+            </div>
+
+            <div class="member-profile-header">
+              <div class="profile-avatar-wrapper">
+                <div class="avatar-aura"></div>
+                <img src="/satria.png" alt="I Komang Gede Satria Arimbawa" class="avatar-img" />
+              </div>
+              <div class="profile-title-group">
+                <span class="role-badge">Team Leader & Backend Architect</span>
+                <h2 class="member-nickname">SATRIA</h2>
+                <h3 class="full-name">I Komang Gede Satria Arimbawa</h3>
+              </div>
+            </div>
+
+            <p class="role-desc">
+              Perancang fondasi dan arsitektur sistem utama TRIQMA. Menguasai pengolahan data berskala tinggi, keamanan server, dan skema database presisi untuk memastikan aplikasi berjalan tanpa kompromi.
+            </p>
+
+            <div class="skills-tag-group">
+              <span class="tech-tag">Golang</span>
+              <span class="tech-tag">NestJS</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">System Design</span>
+              <span class="tech-tag">Microservices</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Zone 2: Ryan -->
+      <section class="zone team-zone" id="zone-2">
+        <div class="double-bezel member-card">
+          <div class="inner-core">
+            <div class="hud-header">
+              <span class="hud-node">[ NODE_02 // PROJECT_MGMT ]</span>
+              <span class="hud-id">SYS_ID #002</span>
+            </div>
+
+            <div class="member-profile-header">
+              <div class="profile-avatar-wrapper">
+                <div class="avatar-aura"></div>
+                <img src="/ryan.png" alt="Gabriel Miraculous Ryan Melsour" class="avatar-img" />
+              </div>
+              <div class="profile-title-group">
+                <span class="role-badge">Project Manager & Execution Lead</span>
+                <h2 class="member-nickname">RYAN</h2>
+                <h3 class="full-name">Gabriel Miraculous Ryan Melsour</h3>
+              </div>
+            </div>
+
+            <p class="role-desc">
+              Pengendali ritme dan arah strategis proyek. Menjamin bahwa setiap visi kreatif dan teknis diterjemahkan secara sempurna menjadi eksekusi produk yang tepat waktu dan memenuhi ekspektasi.
+            </p>
+
+            <div class="skills-tag-group">
+              <span class="tech-tag">Agile / Scrum</span>
+              <span class="tech-tag">Sprint Planning</span>
+              <span class="tech-tag">PRD & Roadmap</span>
+              <span class="tech-tag">Client Alignment</span>
+              <span class="tech-tag">Quality Control</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Zone 3: Duika -->
+      <section class="zone team-zone" id="zone-3">
+        <div class="double-bezel member-card">
+          <div class="inner-core">
+            <div class="hud-header">
+              <span class="hud-node">[ NODE_03 // FRONTEND_ENGINEER ]</span>
+              <span class="hud-id">SYS_ID #003</span>
+            </div>
+
+            <div class="member-profile-header">
+              <div class="profile-avatar-wrapper">
+                <div class="avatar-aura"></div>
+                <img src="/duika.jpg" alt="I Kadek Duika Adi Sucipta" class="avatar-img" />
+              </div>
+              <div class="profile-title-group">
+                <span class="role-badge">Frontend & Creative Technologist</span>
+                <h2 class="member-nickname">DUIKA</h2>
+                <h3 class="full-name">I Kadek Duika Adi Sucipta</h3>
+              </div>
+            </div>
+
+            <p class="role-desc">
+              Penyelaras antarmuka visual dan pengalaman interaktif 3D. Menghidupkan ide-ide abstrak menjadi pengalaman digital yang imersif, responsif, dan memanjakan mata di setiap layar.
+            </p>
+
+            <div class="skills-tag-group">
+              <span class="tech-tag">Three.js / WebGL</span>
+              <span class="tech-tag">GSAP Motion</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">UI Micro-interactions</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Zone 4: Works / Projects -->
+      <section class="zone project-zone" id="zone-project-1">
+        <div class="double-bezel project-card">
+          <div class="inner-core">
+            <div class="hud-header">
+              <span class="hud-node">[ SYSTEM_DEPLOYMENT // 01 ]</span>
+              <span class="hud-id">STATUS: ONLINE</span>
+            </div>
+
+            <div class="project-header">
+              <h2 class="project-title">PROJECT TIKOR</h2>
+              <h3 class="project-subtitle">Sistem Manajemen Survei Lapangan & Penugasan Operator Berbasis Lokasi</h3>
+            </div>
+
+            <div class="skills-tag-group" style="padding-top: 0; padding-bottom: 0.5rem;">
+              <span class="tech-tag">Laravel 12</span>
+              <span class="tech-tag">PHP 8.2</span>
+              <span class="tech-tag">Tailwind CSS v4</span>
+              <span class="tech-tag">Vite</span>
+            </div>
+
+            <p class="role-desc">
+              Aplikasi ini pada dasarnya dirancang untuk Manajemen Survei Lapangan dan Penugasan Operator Berbasis Lokasi (Titik Koordinat/Tikor), dikhususkan untuk pengaturan lalu lintas, parkir, dan perhitungan volume survei kendaraan.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-col">
+                <h4 class="feature-title">🛡️ Akses Admin</h4>
+                <ul class="feature-list">
+                  <li><strong>Live Monitoring Dashboard:</strong> Memantau posisi dan aktivitas operator di lapangan secara langsung.</li>
+                  <li><strong>Data Management:</strong> Menetapkan lokasi uji (Titik Koordinat), manajemen Objek, dan manajemen Tarif.</li>
+                  <li><strong>User Control:</strong> Membuat dan mengelola pengguna serta memantau Log Aktivitas.</li>
+                  <li><strong>Task & Report:</strong> Penugasan operator dan auto-generate laporan cetak PDF mengenai lokasi & kinerja.</li>
+                </ul>
+              </div>
+              <div class="feature-col">
+                <h4 class="feature-title">📡 Akses Operator</h4>
+                <ul class="feature-list">
+                  <li><strong>Dashboard Petugas:</strong> Melakukan klaim tugas dan melihat detail penugasan aktif.</li>
+                  <li><strong>Check Location Radius:</strong> Verifikasi keamanan lokasi untuk memastikan operator berada di titik koordinat sebelum bekerja.</li>
+                  <li><strong>Data Entry Lapangan:</strong> Fitur input hitung data (seperti Hitung Kendaraan) secara real-time.</li>
+                  <li><strong>Lapor Survei:</strong> Mengirim laporan langsung dari lapangan serta *toggle* status kerja (Kerja/Istirahat).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project 2: KALA -->
+      <section class="zone project-zone" id="zone-project-2">
+        <div class="double-bezel project-card">
+          <div class="inner-core">
+            <div class="hud-header">
+              <span class="hud-node">[ SYSTEM_DEPLOYMENT // 02 ]</span>
+              <span class="hud-id">STATUS: ONLINE</span>
+            </div>
+
+            <div class="project-header">
+              <h2 class="project-title">KALA</h2>
+              <h3 class="project-subtitle">Sistem Informasi Manajemen Agenda & Protokol Pimpinan E-Government Kabupaten Badung</h3>
+            </div>
+
+            <div class="skills-tag-group" style="padding-top: 0; padding-bottom: 0.5rem;">
+              <span class="tech-tag">Next.js 14</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Prisma ORM</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">shadcn/ui</span>
+            </div>
+
+            <p class="role-desc">
+              Aplikasi E-Government penjadwalan pimpinan daerah (Bupati, Wakil Bupati, dan Sekda) Kabupaten Badung. Sistem ini dirancang untuk mengubah koordinasi manual menjadi platform terpusat digital dengan <i>Conflict Detection</i> otomatis dan sinkronisasi <i>real-time</i>.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-col">
+                <h4 class="feature-title">📅 Perencanaan & Jadwal</h4>
+                <ul class="feature-list">
+                  <li><strong>Master Calendar & Deteksi Bentrok:</strong> Antarmuka interaktif memvisualisasikan seluruh agenda. Jika ada penambahan di waktu yang sama, sistem menampilkan Pop-Up Peringatan otomatis (Mendukung mode <i>Override</i>).</li>
+                  <li><strong>Antrian Approval & Agenda:</strong> Admin protokol memasukkan agenda <i>pending</i>. Kasubag menyetujuinya lewat satu pintu, kemudian diteruskan ke Ajudan untuk konfirmasi kehadiran (Hadir/Diwakilkan/Berhalangan).</li>
+                </ul>
+              </div>
+              <div class="feature-col">
+                <h4 class="feature-title">🔐 Keamanan & Audit</h4>
+                <ul class="feature-list">
+                  <li><strong>Role-Based Access Control (RBAC):</strong> Hierarki akses ketat. <i>Super Admin</i> (Kasubag) punya kontrol penuh, <i>Admin Protokol</i> merencanakan kegiatan, dan <i>Viewer</i> (Ajudan) hanya untuk konfirmasi kehadiran.</li>
+                  <li><strong>Analytics & Log Audit:</strong> Grafik interaktif (bisa diekspor ke PDF/Excel) dan Log Aktivitas yang merekam seluruh jejak perubahan data (Create/Update/Delete) lengkap dengan perbandingan <i>JSON Diff</i>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outro / The Q Core (Pure 3D Particle Showcase) -->
+      <section class="zone core-zone" id="zone-core">
+        <!-- Card overlay removed so the 3D particle Q formation shines cleanly without obstruction -->
+      </section>
+      
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
