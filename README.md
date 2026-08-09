@@ -84,7 +84,7 @@
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="public/satriaGPT.png" width="120" style="border-radius: 50%" /><br />
+        <img src="public/satriaGPT.jpeg" width="120" style="border-radius: 50%" /><br />
         <b>SATRIA</b><br />
         <sub>I Komang Gede Satria Arimbawa</sub><br />
         <br />
@@ -93,7 +93,7 @@
         <sub>Golang • NestJS • PostgreSQL • Docker • Microservices</sub>
       </td>
       <td align="center" width="33%">
-        <img src="public/ryanGPT.png" width="120" style="border-radius: 50%" /><br />
+        <img src="public/ryanGPT.jpeg" width="120" style="border-radius: 50%" /><br />
         <b>RYAN</b><br />
         <sub>Gabriel Miraculous Ryan Melsour</sub><br />
         <br />
@@ -102,7 +102,7 @@
         <sub>Agile/Scrum • Sprint Planning • PRD • Client Alignment</sub>
       </td>
       <td align="center" width="33%">
-        <img src="public/duikaGPT.jpg" width="120" style="border-radius: 50%" /><br />
+        <img src="public/duikaGPT.jpeg" width="120" style="border-radius: 50%" /><br />
         <b>DUIKA</b><br />
         <sub>I Kadek Duika Adi Sucipta</sub><br />
         <br />
