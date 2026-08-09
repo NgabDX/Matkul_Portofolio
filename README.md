@@ -93,7 +93,7 @@
         <sub>Golang • NestJS • PostgreSQL • Docker • Microservices</sub>
       </td>
       <td align="center" width="33%">
-        <img src="public/ryanGPT.jpeg" width="120" style="border-radius: 50%" /><br />
+        <img src="public/gabrielGPT.jpeg" width="120" style="border-radius: 50%" /><br />
         <b>RYAN</b><br />
         <sub>Gabriel Miraculous Ryan Melsour</sub><br />
         <br />
