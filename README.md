@@ -84,29 +84,29 @@
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="public/satria.png" width="120" style="border-radius: 50%" /><br />
+        <img src="public/satriaGPT.png" width="120" style="border-radius: 50%" /><br />
         <b>SATRIA</b><br />
         <sub>I Komang Gede Satria Arimbawa</sub><br />
         <br />
-        <code>NODE_01 // BACKEND_LEAD</code><br />
+        <code>BACKEND_LEAD</code><br />
         <p><i>Team Leader & Backend Architect</i></p>
         <sub>Golang • NestJS • PostgreSQL • Docker • Microservices</sub>
       </td>
       <td align="center" width="33%">
-        <img src="public/ryan.png" width="120" style="border-radius: 50%" /><br />
+        <img src="public/ryanGPT.png" width="120" style="border-radius: 50%" /><br />
         <b>RYAN</b><br />
         <sub>Gabriel Miraculous Ryan Melsour</sub><br />
         <br />
-        <code>NODE_02 // PROJECT_MGMT</code><br />
+        <code>PROJECT_MGMT</code><br />
         <p><i>Project Manager & Execution Lead</i></p>
         <sub>Agile/Scrum • Sprint Planning • PRD • Client Alignment</sub>
       </td>
       <td align="center" width="33%">
-        <img src="public/duika.jpg" width="120" style="border-radius: 50%" /><br />
+        <img src="public/duikaGPT.jpg" width="120" style="border-radius: 50%" /><br />
         <b>DUIKA</b><br />
         <sub>I Kadek Duika Adi Sucipta</sub><br />
         <br />
-        <code>NODE_03 // FRONTEND_ENGINEER</code><br />
+        <code>FRONTEND_ENGINEER</code><br />
         <p><i>Frontend & Creative Technologist</i></p>
         <sub>Three.js • WebGL • GSAP • TypeScript • Tailwind CSS</sub>
       </td>
