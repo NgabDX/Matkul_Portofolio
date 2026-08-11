@@ -1,6 +1,28 @@
 import * as THREE from 'three';
 import { PORTRAIT_POSITIONS, PORTRAIT_COLORS, PORTRAIT_COUNT } from './portraitData';
 
+// =========================================================================
+// PENGATURAN MANUAL FOTO PROFIL 3D (Bisa diubah sendiri dengan mudah)
+// =========================================================================
+// 1. SKALA / UKURAN FOTO PROFIL 3D (Default: 0.55 = 45% lebih kecil)
+//    - Ubah ke 0.40 jika ingin LEBIH KECIL LAGI
+//    - Ubah ke 0.70 jika ingin LEBIH BESAR
+export const PORTRAIT_SCALE = 0.55; 
+
+// 2. GESER POSISI KIRI / KANAN (Sumbu X)
+//    - Angka minus (misal -4.5) = geser ke kiri
+//    - Angka plus (misal 1.0) = geser ke kanan
+export const PORTRAIT_OFFSET_X = -4.5; 
+
+// 3. GESER POSISI ATAS / BAWAH (Sumbu Y)
+//    - Angka plus (misal 0.5) = geser ke atas
+//    - Angka minus (misal -1.0) = geser ke bawah
+export const PORTRAIT_OFFSET_Y = 0.5;
+
+// Pusat Asli Datasampel
+const PORTRAIT_CENTER_X = -6.5;
+const PORTRAIT_CENTER_Y = 0.8;
+
 export class Particles {
   constructor() {
     this.count = PORTRAIT_COUNT;
@@ -41,7 +63,7 @@ export class Particles {
     });
     this.starMesh = new THREE.Points(starGeo, starMat);
 
-    // --- 2. ULTRA-HD 3D PORTRAIT PARTICLES (Kadek Duika's High-Definition Profile Photo) ---
+    // --- 2. ULTRA-HD 3D PORTRAIT PARTICLES ---
     const geometry = new THREE.BufferGeometry();
     
     this.basePositions = new Float32Array(this.count * 3);
@@ -67,7 +89,7 @@ export class Particles {
       this.positions[i * 3 + 1] = y;
       this.positions[i * 3 + 2] = z;
 
-      // Only 5% of outer edge particles stream toward black hole to keep face crisp
+      // Only 5% outer edge particles stream toward black hole to keep face crisp
       if (Math.random() < 0.05) {
         this.isStreamParticle[i] = 1.0;
         this.streamPhase[i] = Math.random();
@@ -81,7 +103,7 @@ export class Particles {
     geometry.setAttribute('color', new THREE.BufferAttribute(this.colors, 3));
     
     const material = new THREE.PointsMaterial({
-      size: 0.15, // Crisp HD particle size
+      size: 0.13,
       vertexColors: true,
       transparent: true,
       opacity: 1.0,
@@ -124,9 +146,17 @@ export class Particles {
       const floatX = Math.sin(time + i * 0.1) * 0.02 * (1 - morphFactor);
       const floatY = Math.cos(time + i * 0.1) * 0.02 * (1 - morphFactor);
 
-      let curX = THREE.MathUtils.lerp(this.basePositions[idx] + floatX, this.targetPositions[idx] + px, morphFactor);
-      let curY = THREE.MathUtils.lerp(this.basePositions[idx+1] + floatY, this.targetPositions[idx+1] + py, morphFactor);
-      let curZ = THREE.MathUtils.lerp(this.basePositions[idx+2], this.targetPositions[idx+2], morphFactor);
+      // Apply MANUAL SCALE and MANUAL OFFSET
+      const rawTx = this.targetPositions[idx];
+      const rawTy = this.targetPositions[idx+1];
+      const rawTz = this.targetPositions[idx+2];
+
+      const scaledTx = PORTRAIT_OFFSET_X + (rawTx - PORTRAIT_CENTER_X) * PORTRAIT_SCALE + px;
+      const scaledTy = PORTRAIT_OFFSET_Y + (rawTy - PORTRAIT_CENTER_Y) * PORTRAIT_SCALE + py;
+
+      let curX = THREE.MathUtils.lerp(this.basePositions[idx] + floatX, scaledTx, morphFactor);
+      let curY = THREE.MathUtils.lerp(this.basePositions[idx+1] + floatY, scaledTy, morphFactor);
+      let curZ = THREE.MathUtils.lerp(this.basePositions[idx+2], rawTz, morphFactor);
 
       if (morphFactor > 0.5) {
         if (this.isStreamParticle[i] === 1.0) {
