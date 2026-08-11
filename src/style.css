@@ -588,7 +588,12 @@ body {
   color: var(--color-text-muted);
 }
 
-/* TIMELINE CONTAINER */
+/* TIMELINE CONTAINER & ZONE ALIGNMENT */
+#zone-timeline {
+  padding-top: 15rem;
+  margin-bottom: 30vh;
+}
+
 .timeline-container {
   display: flex;
   flex-direction: column;
