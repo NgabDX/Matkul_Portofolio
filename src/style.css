@@ -389,6 +389,11 @@ body {
   border-radius: 9999px;
 }
 
+.badge-label {
+  color: var(--color-vibrant-teal);
+  font-weight: 600;
+}
+
 .hero-cta-group {
   display: flex;
   flex-wrap: wrap;
@@ -696,7 +701,7 @@ body {
   padding: 1.5rem;
   opacity: 0;
   visibility: hidden;
-  transition: all 0.35 ease;
+  transition: all 0.35s ease;
 }
 
 .modal-overlay.active {
@@ -760,12 +765,12 @@ body {
 
 .btn-modal-close {
   background: rgba(255, 255, 255, 0.1);
-  border: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
   color: var(--color-warm-white);
-  font-size: 1.2rem;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  border-radius: 8px;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -775,6 +780,7 @@ body {
 
 .btn-modal-close:hover {
   background: rgba(255, 0, 80, 0.8);
+  border-color: rgba(255, 0, 80, 1);
 }
 
 .modal-body {
