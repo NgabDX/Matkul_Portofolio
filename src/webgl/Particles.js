@@ -41,7 +41,7 @@ export class Particles {
     });
     this.starMesh = new THREE.Points(starGeo, starMat);
 
-    // --- 2. MAIN 3D PORTRAIT PARTICLES (Kadek Duika's Profile Photo) ---
+    // --- 2. ULTRA-HD 3D PORTRAIT PARTICLES (Kadek Duika's High-Definition Profile Photo) ---
     const geometry = new THREE.BufferGeometry();
     
     this.basePositions = new Float32Array(this.count * 3);
@@ -55,8 +55,8 @@ export class Particles {
 
     for (let i = 0; i < this.count; i++) {
       // Base Scattering
-      const x = (Math.random() - 0.5) * 22;
-      const y = (Math.random() - 0.5) * 22;
+      const x = (Math.random() - 0.5) * 26;
+      const y = (Math.random() - 0.5) * 26;
       const z = 12 - Math.random() * 65;
       
       this.basePositions[i * 3] = x;
@@ -67,10 +67,11 @@ export class Particles {
       this.positions[i * 3 + 1] = y;
       this.positions[i * 3 + 2] = z;
 
-      if (Math.random() < 0.15) {
+      // Only 5% of outer edge particles stream toward black hole to keep face crisp
+      if (Math.random() < 0.05) {
         this.isStreamParticle[i] = 1.0;
         this.streamPhase[i] = Math.random();
-        this.streamSpeed[i] = 0.15 + Math.random() * 0.3;
+        this.streamSpeed[i] = 0.1 + Math.random() * 0.25;
       } else {
         this.isStreamParticle[i] = 0.0;
       }
@@ -80,10 +81,10 @@ export class Particles {
     geometry.setAttribute('color', new THREE.BufferAttribute(this.colors, 3));
     
     const material = new THREE.PointsMaterial({
-      size: 0.12, 
+      size: 0.15, // Crisp HD particle size
       vertexColors: true,
       transparent: true,
-      opacity: 0.95,
+      opacity: 1.0,
       blending: THREE.NormalBlending,
       depthWrite: false
     });
@@ -100,11 +101,10 @@ export class Particles {
   }
 
   update(progress) {
-    const morphFactor = Math.max(0, Math.min((progress - 0.75) * 4.0, 1.0));
+    const morphFactor = Math.max(0, Math.min((progress - 0.65) * 3.5, 1.0));
     const positions = this.mesh.geometry.attributes.position.array;
     const time = Date.now() * 0.0015;
 
-    // Twinkle Starfield
     if (this.starMesh) {
       this.starMesh.rotation.z = time * 0.02;
     }
@@ -117,21 +117,20 @@ export class Particles {
       
       let px = 0, py = 0;
       if (morphFactor > 0) {
-        px = this.mouseX * 2.6 * morphFactor;
-        py = this.mouseY * 2.6 * morphFactor;
+        px = this.mouseX * 1.5 * morphFactor;
+        py = this.mouseY * 1.5 * morphFactor;
       }
       
-      const floatX = Math.sin(time + i) * 0.05 * (1 - morphFactor);
-      const floatY = Math.cos(time + i) * 0.05 * (1 - morphFactor);
+      const floatX = Math.sin(time + i * 0.1) * 0.02 * (1 - morphFactor);
+      const floatY = Math.cos(time + i * 0.1) * 0.02 * (1 - morphFactor);
 
       let curX = THREE.MathUtils.lerp(this.basePositions[idx] + floatX, this.targetPositions[idx] + px, morphFactor);
       let curY = THREE.MathUtils.lerp(this.basePositions[idx+1] + floatY, this.targetPositions[idx+1] + py, morphFactor);
       let curZ = THREE.MathUtils.lerp(this.basePositions[idx+2], this.targetPositions[idx+2], morphFactor);
 
       if (morphFactor > 0.5) {
-        // Stellar Stream Physics toward black hole
         if (this.isStreamParticle[i] === 1.0) {
-          this.streamPhase[i] += 0.005 * this.streamSpeed[i];
+          this.streamPhase[i] += 0.004 * this.streamSpeed[i];
           if (this.streamPhase[i] > 1.0) {
             this.streamPhase[i] -= 1.0;
           }
@@ -142,7 +141,7 @@ export class Particles {
           const pathY = THREE.MathUtils.lerp(curY, blackHoleCenter.y, t);
           const pathZ = THREE.MathUtils.lerp(curZ, blackHoleCenter.z, t);
 
-          const swirlRadius = (1.0 - t) * 1.5;
+          const swirlRadius = (1.0 - t) * 1.2;
           const swirlAngle = time * 2.0 + i;
           
           curX = pathX + Math.sin(swirlAngle) * swirlRadius * t;
@@ -150,25 +149,15 @@ export class Particles {
           curZ = pathZ + Math.sin(swirlAngle * 0.5) * swirlRadius * t;
         }
 
-        // Standard Gravity vs Quantum Shield
         const dx = curX - blackHoleCenter.x;
         const dy = curY - blackHoleCenter.y;
         const dist = Math.sqrt(dx * dx + dy * dy);
 
         if (dist < shieldRadius && dist > 0.01) {
-          const pushForce = (shieldRadius - dist) * 0.18 * morphFactor;
+          const pushForce = (shieldRadius - dist) * 0.15 * morphFactor;
           curX += (dx / dist) * pushForce;
           curY += (dy / dist) * pushForce;
         }
-
-        const swirlAngle = 0.012 * morphFactor;
-        const cosA = Math.cos(swirlAngle);
-        const sinA = Math.sin(swirlAngle);
-        const relX = curX - blackHoleCenter.x;
-        const relY = curY - blackHoleCenter.y;
-        
-        curX = blackHoleCenter.x + (relX * cosA - relY * sinA);
-        curY = blackHoleCenter.y + (relX * sinA + relY * cosA);
       }
       
       positions[idx] = curX;
