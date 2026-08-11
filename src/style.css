@@ -647,6 +647,33 @@ body {
   color: var(--color-text-muted);
 }
 
+/* 3D SHOWCASE ZONE (PURE WEBGL VIEW: NO CARDS, NO FOOTER OBSTRUCTION) */
+.core-zone {
+  min-height: 120vh;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 6rem;
+  pointer-events: none;
+}
+
+.showcase-hint {
+  pointer-events: auto;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--color-vibrant-teal);
+  background: rgba(11, 15, 25, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 242, 254, 0.35);
+  padding: 0.6rem 1.5rem;
+  border-radius: 9999px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
 /* FOOTER */
 .footer-zone {
   padding: 3rem 1.5rem;
