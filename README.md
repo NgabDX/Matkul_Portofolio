@@ -1,11 +1,11 @@
-# 🌌 E-Portofolio UTS 3D WebGL — Kadek Duika
+#  E-Portofolio UTS 3D WebGL — Kadek Duika
 
 > **Draft E-Portofolio Berbasis Website 3D Interaktif**
 > Dibuat untuk memenuhi Tugas Ujian Tengah Semester (UTS) — Mahasiswa S1 Sistem Informasi **ITB STIKOM Bali**.
 
 ---
 
-## 📌 Deskripsi Proyek
+##  Deskripsi Proyek
 
 Website ini adalah **E-Portofolio Berbasis 3D WebGL** interaktif yang dirancang untuk menampilkan profil profesional, rekam jejak akademik, keahlian teknis, dan portofolio proyek **I Kadek Duika Adi Sucipta** secara modern dan futuristik.
 
@@ -13,18 +13,18 @@ Menggabungkan teknologi grafis 3D **Three.js** dengan sistem kontrol animasi **G
 
 ---
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
-- **🚀 3D Scroll-Driven Camera Journey**: Perjalanan kamera 3D interaktif di ruang angkasa yang menyesuaikan dengan seksi halaman yang sedang dibaca.
-- **👤 HD 3D Particle Profile Portrait**: Formasi ~14.000 titik partikel 3D WebGL yang membentuk potret foto profil formal dengan warna presisi, dilengkapi fitur *360° Drag & Rotate*.
-- **🕳️ Black Hole & Accretion Disk Physics**: Simulasi *Event Horizon* serba hitam dengan *photonic volumetric glow* dan ribuan partikel piringan akresi (*accretion disk*).
-- **🪐 Planet-Planet 3D per Seksi**: Tata surya planet 3D yang menghiasi setiap seksi halaman (*Hero, Skills, Projects, Timeline, 3D Showcase*).
-- **📋 Biografi & Dokumen CV Modal**: Pengaksesan profil lengkap serta fitur modal preview dan unduh dokumen resmi **CV (PDF)**.
-- **💻 Responsive & Glassmorphism Design**: Antarmuka antariksa modern (*Dark Glassmorphism*) tanpa efek menyala berlebihan pada kartu UI.
+- ** 3D Scroll-Driven Camera Journey**: Perjalanan kamera 3D interaktif di ruang angkasa yang menyesuaikan dengan seksi halaman yang sedang dibaca.
+- ** HD 3D Particle Profile Portrait**: Formasi ~14.000 titik partikel 3D WebGL yang membentuk potret foto profil formal dengan warna presisi, dilengkapi fitur *360° Drag & Rotate*.
+- ** Black Hole & Accretion Disk Physics**: Simulasi *Event Horizon* serba hitam dengan *photonic volumetric glow* dan ribuan partikel piringan akresi (*accretion disk*).
+- ** Planet-Planet 3D per Seksi**: Tata surya planet 3D yang menghiasi setiap seksi halaman (*Hero, Skills, Projects, Timeline, 3D Showcase*).
+- ** Biografi & Dokumen CV Modal**: Pengaksesan profil lengkap serta fitur modal preview dan unduh dokumen resmi **CV (PDF)**.
+- ** Responsive & Glassmorphism Design**: Antarmuka antariksa modern (*Dark Glassmorphism*) tanpa efek menyala berlebihan pada kartu UI.
 
 ---
 
-## 🛠️ Stack Teknologi
+##  Stack Teknologi
 
 - **Core & Build Tool**: [Vite](https://vitejs.dev/) + HTML5 + Vanilla JavaScript (ES6+)
 - **3D Graphics Engine**: [Three.js](https://threejs.org/)
@@ -34,7 +34,7 @@ Menggabungkan teknologi grafis 3D **Three.js** dengan sistem kontrol animasi **G
 
 ---
 
-## 📂 Struktur Direktori
+##  Struktur Direktori
 
 ```text
 3DPortofolioWebsite/
@@ -54,7 +54,7 @@ Menggabungkan teknologi grafis 3D **Three.js** dengan sistem kontrol animasi **G
 
 ---
 
-## 🚀 Cara Menjalankan Proyek Secara Lokal
+##  Cara Menjalankan Proyek Secara Lokal
 
 1. **Clone repository ini:**
    ```bash
@@ -82,10 +82,10 @@ Menggabungkan teknologi grafis 3D **Three.js** dengan sistem kontrol animasi **G
 
 ---
 
-## 👨‍💻 Profil Pembuat
+##  Profil Pembuat
 
 * **Nama**: I Kadek Duika Adi Sucipta
-* **NIM / Jurusan**: S1 Sistem Informasi (Mahasiswa Tingkat Akhir)
+* **NIM**: 230030078 
+* **NIM / Jurusan**: S1 Sistem Informasi 
 * **Kampus**: ITB STIKOM Bali
 * **Email**: kadekduika08@gmail.com
-* **Lokasi**: Badung, Bali
