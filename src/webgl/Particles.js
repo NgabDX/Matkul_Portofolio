@@ -12,12 +12,12 @@ export const PORTRAIT_SCALE = 0.55;
 // 2. GESER POSISI KIRI / KANAN (Sumbu X)
 //    - Angka minus (misal -4.5) = geser ke kiri
 //    - Angka plus (misal 1.0) = geser ke kanan
-export const PORTRAIT_OFFSET_X = -4.5; 
+export const PORTRAIT_OFFSET_X = -10; 
 
 // 3. GESER POSISI ATAS / BAWAH (Sumbu Y)
 //    - Angka plus (misal 0.5) = geser ke atas
 //    - Angka minus (misal -1.0) = geser ke bawah
-export const PORTRAIT_OFFSET_Y = 0.5;
+export const PORTRAIT_OFFSET_Y = +5;
 
 // Pusat Asli Datasampel
 const PORTRAIT_CENTER_X = -6.5;

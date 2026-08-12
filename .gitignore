@@ -6,7 +6,7 @@ node_modules/
 dist/
 build/
 
-# IDE / System files
+# IDE & OS System files
 .vscode/
 .idea/
 .DS_Store
@@ -22,7 +22,9 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Hidden files & internal agent specs (per request)
+# Hidden files & private project folders (User Specified Exclusions)
 .agents/
-implementation_plan.md
 skills-lock.json
+docs/
+public/
+implementation_plan.md
